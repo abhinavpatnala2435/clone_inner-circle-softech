@@ -1,0 +1,226 @@
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(#0b2a47,#1d3f66);
+color:white;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#0b2a47;
+}
+
+.logo{
+display:flex;
+align-items:center;
+}
+
+.logo img{
+height:40px;
+margin-right:10px;
+}
+
+ul{
+display:flex;
+list-style:none;
+}
+
+ul li{
+margin-left:20px;
+}
+
+ul li a{
+color:white;
+text-decoration:none;
+}
+
+.form-box{
+width:350px;
+background:#f4f4f4;
+color:black;
+margin:120px auto;
+padding:40px;
+border-radius:10px;
+text-align:center;
+}
+
+.form-box h2{
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#0b2a47;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#133d6b;
+}
+body{
+margin:0;
+font-family:Arial;
+background:#0e2a47;
+color:white;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#0b2a47;
+}
+
+.logo{
+display:flex;
+align-items:center;
+}
+
+.logo img{
+height:40px;
+margin-right:10px;
+}
+
+ul{
+display:flex;
+list-style:none;
+}
+
+ul li{
+margin-left:20px;
+}
+
+ul li a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+margin-top:150px;
+}
+
+.btn{
+background:#1da1f2;
+padding:10px 20px;
+color:white;
+text-decoration:none;
+margin:10px;
+border-radius:5px;
+}
+
+.form-container{
+width:300px;
+margin:100px auto;
+background:white;
+color:black;
+padding:30px;
+border-radius:10px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#1da1f2;
+border:none;
+color:white;
+}
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(#0b2a47,#1d3f66);
+color:white;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#0b2a47;
+}
+
+.logo{
+display:flex;
+align-items:center;
+}
+
+.logo img{
+height:40px;
+margin-right:10px;
+}
+
+ul{
+display:flex;
+list-style:none;
+}
+
+ul li{
+margin-left:20px;
+}
+
+ul li a{
+color:white;
+text-decoration:none;
+}
+
+.form-box{
+width:350px;
+background:#f4f4f4;
+color:black;
+margin:120px auto;
+padding:40px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.form-box h2{
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#0b2a47;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#173d63;
+}
